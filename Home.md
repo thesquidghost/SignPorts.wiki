@@ -164,12 +164,12 @@ api.teleportPlayerToSignPort(player, signPort);
 ### Creating a SignPort
 
 1. Place a sign at the desired location.
-2. Run `/signport create <name>` while looking at the sign.
+2. Write [SignPort] (or whatever you have it set to on your server).
 3. Follow the prompts to set the icon, name, and description.
 
 ### Using the SignPorts GUI
 
-1. Run `/signport gui` or `/signportmenu` to open the menu.
+1. Run `/signport gui` or `/signportmenu` to open the menu, see full list of aliases in the config.yml.
 2. Click on a SignPort icon to teleport to that location.
 
 ### Editing Your SignPort
@@ -181,6 +181,8 @@ api.teleportPlayerToSignPort(player, signPort);
 ### Removing a SignPort
 
 Run `/signport remove <name>` to remove your SignPort.
+or;
+Break the sign.
 
 ## Admin Guide
 
@@ -198,6 +200,7 @@ Run `/signport remove <name>` to remove your SignPort.
 ## Troubleshooting
 
 - If a player can't create a SignPort, check their permissions and the `max-signports-per-player` setting.
+- If a player still can't create a SignPort, tell them to check the chatbox for any errors (they most likely are trying to place it on a block that they haven't claimed.)
 - For teleportation issues, ensure the destination is safe and the player's cooldown has expired.
 - If the GUI isn't working, verify that the server has a compatible version of the required dependencies.
 
