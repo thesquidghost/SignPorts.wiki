@@ -16,6 +16,60 @@
 
 SignPorts is a unique player warp plugin for Bukkit/Spigot servers that allows players to create and manage their own teleportation points using in-game signs. Unlike traditional warp plugins, SignPorts integrates seamlessly with the game world, providing an immersive and intuitive experience for players.
 
+## Why SignPorts?
+
+SignPorts was developed to address several limitations and inconveniences found in traditional teleportation and warp plugins. Here's why SignPorts stands out:
+
+### Beyond Simple Sign Teleportation
+
+Many existing plugins use signs as direct teleportation points, where interacting with the sign immediately teleports the player to another location. While this can be convenient, it has several drawbacks:
+
+1. Accidental Teleportation: Players might unintentionally teleport by misclicking on a sign.
+2. Limited Information: Signs provide very limited space for describing the destination.
+3. Lack of Flexibility: These systems often don't allow for easy management or customization of teleport points.
+
+### More Than Just Sign-to-Sign Travel
+
+Some plugins restrict teleportation to only between signs. SignPorts breaks this limitation by allowing players to set up diverse destinations:
+
+- Shop Entrances: Players can create easy access points to their shops.
+- Claim Spawns: Set up a central arrival point for player claims or territories.
+- Points of Interest: Highlight and provide access to important locations in the world.
+
+### Organized and Exclusive Menu System
+
+Unlike traditional warp systems that clutter server-wide warp lists, SignPorts offers:
+
+1. Dedicated Menu: All SignPorts are accessible through an exclusive, organized menu.
+2. Clean Interface: Avoid the clutter of long `/warp list` commands or mixing with server-wide warps.
+3. Visual Representation: Each SignPort can have a custom icon in the menu, making it easy to identify at a glance.
+
+### Player Empowerment
+
+SignPorts gives more control to the players:
+
+1. Custom Descriptions: Players can provide detailed descriptions of their SignPorts.
+2. Personalized Icons: Choose any item as an icon to represent the SignPort in the menu.
+3. Easy Management: Players can create, edit, and remove their own SignPorts without admin intervention.
+
+### Server Performance and Management
+
+From a server management perspective, SignPorts offers several advantages:
+
+1. Reduced Clutter: Keeps player-created teleport points separate from essential server warps.
+2. Performance Friendly: The menu-based system is more efficient than processing numerous sign interactions.
+3. Abuse Prevention: Built-in cooldown system and admin controls to prevent misuse.
+
+### Immersive Experience
+
+SignPorts maintains the immersive Minecraft experience:
+
+1. Physical Presence: Signs serve as visible markers in the world, maintaining the game's physicality.
+2. Lore-Friendly: Can be integrated into server lore as "magical portals" or "teleportation networks".
+3. Customizable: Server owners can tailor the plugin's language and features to fit their server's theme.
+
+In summary, SignPorts was created to offer a more flexible, organized, and player-friendly approach to teleportation. It combines the best aspects of sign-based and menu-based teleportation systems, providing a unique solution that enhances player experience while maintaining server order and performance.
+
 ## Features
 
 - Player-created teleportation points using signs
